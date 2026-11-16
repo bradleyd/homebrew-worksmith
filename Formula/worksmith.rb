@@ -1,8 +1,8 @@
 class Worksmith < Formula
   desc "Minimal terminal coding-agent harness that keeps weaker models on task"
   homepage "https://github.com/bradleyd/worksmith"
-  url "https://github.com/bradleyd/worksmith/releases/download/v0.8.0/worksmith-0.8.0-aarch64-apple-darwin.tar.gz"
-  sha256 "2479d6f0f4e2727ea6f0905d022f6997864d93b8d6ad57374a4d3886e2ca086e"
+  url "https://github.com/bradleyd/worksmith/releases/download/v0.8.1/worksmith-0.8.1-aarch64-apple-darwin.tar.gz"
+  sha256 "7e8065bff95ae8ddd548f56f950c962edacc5c0c53f0a84554bfc5e530709af9"
   license "MIT"
 
   on_linux do
